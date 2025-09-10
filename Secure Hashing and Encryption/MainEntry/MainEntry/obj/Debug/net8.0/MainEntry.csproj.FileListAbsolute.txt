@@ -1,0 +1,14 @@
+C:\Users\MINDS\OneDrive\Desktop\MainEntry\MainEntry\bin\Debug\net8.0\MainEntry.exe
+C:\Users\MINDS\OneDrive\Desktop\MainEntry\MainEntry\bin\Debug\net8.0\MainEntry.deps.json
+C:\Users\MINDS\OneDrive\Desktop\MainEntry\MainEntry\bin\Debug\net8.0\MainEntry.runtimeconfig.json
+C:\Users\MINDS\OneDrive\Desktop\MainEntry\MainEntry\bin\Debug\net8.0\MainEntry.dll
+C:\Users\MINDS\OneDrive\Desktop\MainEntry\MainEntry\bin\Debug\net8.0\MainEntry.pdb
+C:\Users\MINDS\OneDrive\Desktop\MainEntry\MainEntry\obj\Debug\net8.0\MainEntry.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MINDS\OneDrive\Desktop\MainEntry\MainEntry\obj\Debug\net8.0\MainEntry.AssemblyInfoInputs.cache
+C:\Users\MINDS\OneDrive\Desktop\MainEntry\MainEntry\obj\Debug\net8.0\MainEntry.AssemblyInfo.cs
+C:\Users\MINDS\OneDrive\Desktop\MainEntry\MainEntry\obj\Debug\net8.0\MainEntry.csproj.CoreCompileInputs.cache
+C:\Users\MINDS\OneDrive\Desktop\MainEntry\MainEntry\obj\Debug\net8.0\MainEntry.dll
+C:\Users\MINDS\OneDrive\Desktop\MainEntry\MainEntry\obj\Debug\net8.0\refint\MainEntry.dll
+C:\Users\MINDS\OneDrive\Desktop\MainEntry\MainEntry\obj\Debug\net8.0\MainEntry.pdb
+C:\Users\MINDS\OneDrive\Desktop\MainEntry\MainEntry\obj\Debug\net8.0\MainEntry.genruntimeconfig.cache
+C:\Users\MINDS\OneDrive\Desktop\MainEntry\MainEntry\obj\Debug\net8.0\ref\MainEntry.dll
